@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-11-14T17:09:38+00:00",
+  "actualizado_utc": "2026-12-17T17:14:18+00:00",
   "fuentes": {
     "6374": {
       "id_norma": "6374",
@@ -1369,7 +1369,7 @@
       "marcador": "Decreto Ley N.º 825, de 1974, del Ministerio de Hacienda, que aprueba la Ley sobre Impuesto a las Ventas y Servicios.",
       "titulo_bcn": "LEY SOBRE IMPUESTO A LAS VENTAS Y SERVICIOS",
       "vigencia_actual": {
-        "desde": "2026-03-05",
+        "desde": "2026-03-01",
         "hasta": "2222-02-01",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -1857,12 +1857,12 @@
         },
         {
           "desde": "2025-10-25",
-          "hasta": "2026-03-04",
+          "hasta": "2026-02-28",
           "tipo": "1",
           "descripcion": "Intermedio"
         },
         {
-          "desde": "2026-03-05",
+          "desde": "2026-03-01",
           "hasta": "2222-02-01",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -1889,7 +1889,7 @@
           }
         ]
       },
-      "huella": "ef47b9531082fba04739792db414d0e5cde973b893d6d528a538385b566beac0",
+      "huella": "80f7091025d3ee3399fe9643884e570ce6cbf75c88d934617cbbb5ddb09ec761",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
