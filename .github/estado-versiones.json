@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-17T17:14:18+00:00",
+  "actualizado_utc": "2026-12-23T17:55:15+00:00",
   "fuentes": {
     "6374": {
       "id_norma": "6374",
@@ -2092,8 +2092,8 @@
       "marcador": "Decreto Ley N.º 3.475, de 1980, del Ministerio de Hacienda, que modifica la Ley de Timbres y Estampillas contenida en el Decreto Ley N.º 619, de 1974.",
       "titulo_bcn": "MODIFICA LA LEY DE TIMBRES Y ESTAMPILLAS CONTENIDA EN EL DECRETO LEY N° 619, DE 1974",
       "vigencia_actual": {
-        "desde": "2026-01-01",
-        "hasta": "",
+        "desde": "2026-06-23",
+        "hasta": "2026-12-31",
         "tipo": "2",
         "descripcion": "Última Versión"
       },
@@ -2568,19 +2568,37 @@
         },
         {
           "desde": "2026-01-01",
-          "hasta": "",
+          "hasta": "2026-06-22",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-06-23",
+          "hasta": "2026-12-31",
           "tipo": "2",
           "descripcion": "Última Versión"
+        },
+        {
+          "desde": "2027-01-01",
+          "hasta": "",
+          "tipo": "7",
+          "descripcion": "Con Vigencia Diferida por Fecha"
         }
       ],
       "fecha_version": "1996-12-09",
       "fecha_actualizacion_texto": "1996-12-09",
       "eventos_pendientes": [],
       "diferido": {
-        "presente": false,
-        "alertas": []
+        "presente": true,
+        "alertas": [
+          {
+            "clase": "diferido",
+            "texto": "Tiene texto diferido",
+            "mensaje": "Con modificaciones que regirán a contar del 01-ENE-2027"
+          }
+        ]
       },
-      "huella": "ee2314ed60745d4e8c5d3394ec8982eaf31d6da2054e94301ae305771b3e82cb",
+      "huella": "23aecf2b2e3814051b21439e88a059e8e96ecd931407bdffa79b184b5d554de2",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
