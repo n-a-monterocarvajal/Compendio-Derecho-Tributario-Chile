@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-23T17:55:15+00:00",
+  "actualizado_utc": "2026-12-29T18:56:42+00:00",
   "fuentes": {
     "6374": {
       "id_norma": "6374",
@@ -3025,7 +3025,7 @@
       "marcador": "Decreto con Fuerza de Ley N.º 1, de 1998, del Ministerio de Hacienda, que fija el texto refundido, coordinado, sistematizado y actualizado de la Ley N.º 17.235, sobre Impuesto Territorial.",
       "titulo_bcn": "FIJA TEXTO REFUNDIDO, COORDINADO, SISTEMATIZADO Y ACTUALIZADO DE LA LEY NUMERO 17.235 SOBRE IMPUESTO TERRITORIAL",
       "vigencia_actual": {
-        "desde": "2025-03-29",
+        "desde": "2026-12-24",
         "hasta": "2026-12-31",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -3183,6 +3183,12 @@
         },
         {
           "desde": "2025-03-29",
+          "hasta": "2026-12-23",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-24",
           "hasta": "2026-12-31",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -3207,7 +3213,7 @@
           }
         ]
       },
-      "huella": "75f966b9bec270ed44b67658cf54fb6850cd3fec7b2b05975a7c68fe66e7a240",
+      "huella": "3f16a0fa210ecd8d0aaddc55d135e72698abb66b73e74aa0e02f480e9d41fccc",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -3457,10 +3463,10 @@
       "marcador": "Ley N.º 21.850, para la reconstrucción nacional y el desarrollo económico y social. Selección: artículos 12, 13, 20, 22 y 23; artículo 26, que crea el estatuto de invariabilidad tributaria para inversionistas; artículos 27 y 34, y disposiciones transitorias.",
       "titulo_bcn": "PARA LA RECONSTRUCCIÓN NACIONAL Y EL DESARROLLO ECONÓMICO Y SOCIAL",
       "vigencia_actual": {
-        "desde": "2026-10-17",
+        "desde": "2026-12-24",
         "hasta": "",
-        "tipo": "3",
-        "descripcion": "Única"
+        "tipo": "2",
+        "descripcion": "Última Versión"
       },
       "vigencias": [
         {
@@ -3468,6 +3474,18 @@
           "hasta": "",
           "tipo": "3",
           "descripcion": "Única"
+        },
+        {
+          "desde": "2026-10-17",
+          "hasta": "2026-12-23",
+          "tipo": "0",
+          "descripcion": "Texto Original"
+        },
+        {
+          "desde": "2026-12-24",
+          "hasta": "",
+          "tipo": "2",
+          "descripcion": "Última Versión"
         }
       ],
       "fecha_version": "2026-10-17",
@@ -3477,7 +3495,7 @@
         "presente": false,
         "alertas": []
       },
-      "huella": "58d6b95ae4ac00f2aa28d39d50c9858c9fee8a52f9b0284f888a0b61de18a477",
+      "huella": "4ee65164c810de9a721cd72b45755f7c6eaee0fde2afad06b86a0229b65183ae",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
