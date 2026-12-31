@@ -1,6 +1,6 @@
 {
   "schema_version": 1,
-  "actualizado_utc": "2026-12-29T18:56:42+00:00",
+  "actualizado_utc": "2026-12-31T18:46:48+00:00",
   "fuentes": {
     "6374": {
       "id_norma": "6374",
@@ -586,7 +586,7 @@
       "marcador": "Decreto Ley N.º 824, de 1974, del Ministerio de Hacienda, que aprueba el texto de la Ley sobre Impuesto a la Renta.",
       "titulo_bcn": "APRUEBA TEXTO QUE INDICA DE LA LEY SOBRE IMPUESTO A LA RENTA",
       "vigencia_actual": {
-        "desde": "2026-11-01",
+        "desde": "2026-12-24",
         "hasta": "2026-12-31",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -1326,6 +1326,12 @@
         },
         {
           "desde": "2026-11-01",
+          "hasta": "2026-12-23",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-24",
           "hasta": "2026-12-31",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -1356,7 +1362,7 @@
           }
         ]
       },
-      "huella": "6b65c1887a6781430d944920703b9d46a3e7f8767f8e28064d8e45a4fb8a5251",
+      "huella": "3b86fec7945c2502b7b7711bea87a8e23b70657b146de4ef1a2a7f08b3afc9e5",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
@@ -2611,7 +2617,7 @@
       "marcador": "Decreto con Fuerza de Ley N.º 7, de 1980, del Ministerio de Hacienda, que fija el texto de la Ley Orgánica del Servicio de Impuestos Internos y adecua disposiciones legales que señala.",
       "titulo_bcn": "FIJA TEXTO DE LA LEY ORGANICA DEL SERVICIO DE IMPUESTOS INTERNOS Y ADECUA DISPOSICIONES LEGALES QUE SEÑALA",
       "vigencia_actual": {
-        "desde": "2025-05-01",
+        "desde": "2026-12-24",
         "hasta": "",
         "tipo": "2",
         "descripcion": "Última Versión"
@@ -2715,6 +2721,12 @@
         },
         {
           "desde": "2025-05-01",
+          "hasta": "2026-12-23",
+          "tipo": "1",
+          "descripcion": "Intermedio"
+        },
+        {
+          "desde": "2026-12-24",
           "hasta": "",
           "tipo": "2",
           "descripcion": "Última Versión"
@@ -2727,7 +2739,7 @@
         "presente": false,
         "alertas": []
       },
-      "huella": "13a3b2686fc8849e67a49c2f1e613a873cd4705b97e312d02f55ad55eff5b289",
+      "huella": "0d6d7a45575c46127062e5d37fa754616c806124f8feb7e00deea46dc8027b3a",
       "estado": {
         "derogado": false,
         "derogacion_tacita": [],
